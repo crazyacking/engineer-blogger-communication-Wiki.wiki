@@ -1,6 +1,7 @@
 - weishu
 - Android开发
 - 个人博客：http://weishu.me
-- 微博：@别shuo不快乐
+- 微博：[@别shuo不快乐](http://www.weibo.com/u/2174060732?is_all=1)
+- 知乎：[@田Weishu](https://www.zhihu.com/people/tian-weishu)
 - Github：http://github.com/tiann
 - Email：twsxtd@gmail.com
