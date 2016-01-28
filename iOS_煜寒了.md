@@ -7,3 +7,5 @@
 * 微博：[@煜寒了](http://weibo.com/2621837475/profile?topnav=1&wvr=6)
 * Github：[http://github.com/yuhanle](http://github.com/yuhanle)
 * Email：[thinkerdown@gmail.com](mailto:thinkerdown@gmail.com)
+
+![至简生活](http://7xqhcq.com1.z0.glb.clouddn.com/qrcode_for_yuhanle.jpg)
